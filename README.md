@@ -28,6 +28,10 @@ CS student building practical software, learning how systems work and break, and
 
 Currently building web applications, security tools, and product experiments. Shipping projects as they become worth showing.
 
+- [Enterprise IT Infrastructure Lab](https://github.com/NicoCipher/Enterprise-IT-Infrastructure-Lab): Windows Server, Active Directory, DNS and Group Policy, with screenshots from the lab.
+- [DepotFlow](https://github.com/NicoCipher/DepotFlow): A phone-first app for drinks depots to record sales, stock and empty crates.
+- [JobSift](https://github.com/NicoCipher/JobSift): Finds engineering roles on employer job boards.
+
 ---
 
 ### `> learning`
